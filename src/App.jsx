@@ -1,6 +1,7 @@
 import { useState,useEffect } from 'react';
 import Colores_Li from './Colores_Li';
 import Formulario from './Formulario';
+import Login from './Login';
 
 function App() {
   let [colores, setColores] = useState([]);
@@ -31,6 +32,7 @@ function App() {
   }
 
   return (<>
+      <Login />
       <Formulario crearColor={crearColor}/>
       <ul>
         {
